@@ -30,6 +30,11 @@ export const metadata: Metadata = {
     template: `%s — ${APP_CONFIG.name}`,
   },
   description: APP_CONFIG.description,
+  icons: {
+    icon: "/logo.jpg",
+    shortcut: "/logo.jpg",
+    apple: "/logo.jpg",
+  },
   openGraph: {
     title: `${APP_CONFIG.name} — ${APP_CONFIG.tagline}`,
     description: APP_CONFIG.description,

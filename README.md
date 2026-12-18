@@ -1,6 +1,6 @@
-# CrewPass — Festival & Comic Con Student Volunteer Platform
+# RapidCrew — Festival & Comic Con Student Volunteer Platform
 
-CrewPass (configurable in a single constant inside `src/lib/config.ts` via `APP_CONFIG.name`) is a full-stack Next.js 15 + Supabase platform for college-student event organisers running live concerts, Comic Cons, and campus tours staffed by student volunteers.
+RapidCrew (configurable in a single constant inside `src/lib/config.ts` via `APP_CONFIG.name`) is a full-stack Next.js 15 + Supabase platform for college-student event organisers running live concerts, Comic Cons, and campus tours staffed by student volunteers.
 
 ---
 

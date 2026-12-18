@@ -7,7 +7,7 @@ function getResendClient() {
   return new Resend(apiKey);
 }
 
-const FROM_EMAIL = process.env.EMAIL_FROM || `${APP_CONFIG.name} <crew@vibeevents.example>`;
+const FROM_EMAIL = process.env.EMAIL_FROM || `${APP_CONFIG.name} <crew@rapidcrew.example>`;
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 function escapeHtml(str: string): string {

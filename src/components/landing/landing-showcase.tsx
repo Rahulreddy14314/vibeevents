@@ -467,10 +467,8 @@ export function LandingShowcase({
       <footer className="px-4 pt-16 pb-10 sm:px-8">
         <div className="mx-auto max-w-[1400px] space-y-12">
           <div className="grid grid-cols-12 gap-6 items-start">
-            <div className="col-span-12 md:col-span-6 space-y-2">
-              <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-                {APP_CONFIG.name}
-              </div>
+            <div className="col-span-12 md:col-span-6 space-y-3">
+              <BrandLogo href="/" showTag />
               <p className="text-sm text-muted-foreground max-w-sm">
                 {APP_CONFIG.description}
               </p>

@@ -1,9 +1,9 @@
 export const APP_CONFIG = {
-  name: "Vibe Events",
+  name: "RapidCrew",
   tagline: "Volunteer operations for live concerts and comic conventions.",
   description:
     "Editorial event-crew management connecting university students with live concerts, comic conventions, and touring productions.",
-  contactEmail: "crew@vibeevents.example",
+  contactEmail: "crew@rapidcrew.example",
   supportCity: "Hyderabad & Touring Venues",
   maxUploadBytes: 5 * 1024 * 1024, // 5MB
   allowedIdMimeTypes: ["image/jpeg", "image/png", "application/pdf"] as const,
@@ -13,7 +13,7 @@ export const APP_CONFIG = {
     "image/webp",
     "image/svg+xml",
   ] as const,
-  qrSecretSalt: "vibeevents-pass-v1",
+  qrSecretSalt: "rapidcrew-pass-v1",
 } as const;
 
 export const VOLUNTEER_SKILLS = [
