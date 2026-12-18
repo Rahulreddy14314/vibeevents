@@ -221,7 +221,7 @@ export function ApplicationWizard({
   editApplicationId?: string;
 }) {
   const router = useRouter();
-  const storageKey = `vibeevents-draft-${event.id}`;
+  const storageKey = `rapidcrew-draft-${event.id}`;
   const [step, setStep] = useState(0);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [submitting, setSubmitting] = useState(false);

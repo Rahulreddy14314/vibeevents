@@ -110,7 +110,7 @@ export async function volunteerSignupAction(formData: {
 
   return {
     success:
-      "Check your inbox! We sent a verification link to confirm your email before entering your CrewPass dashboard.",
+      "Check your inbox. We sent a verification link to confirm your email before entering your RapidCrew dashboard.",
   };
 }
 

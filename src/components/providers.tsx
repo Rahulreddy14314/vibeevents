@@ -23,7 +23,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<Theme>("dark");
 
   useEffect(() => {
-    const saved = window.localStorage.getItem("vibeevents-theme") as Theme | null;
+    const saved = window.localStorage.getItem("rapidcrew-theme") as Theme | null;
     if (saved === "light" || saved === "dark") {
       setTheme(saved);
       document.documentElement.classList.toggle("light", saved === "light");
@@ -33,7 +33,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
   const toggleTheme = () => {
     setTheme((prev) => {
       const next: Theme = prev === "dark" ? "light" : "dark";
-      window.localStorage.setItem("vibeevents-theme", next);
+      window.localStorage.setItem("rapidcrew-theme", next);
       document.documentElement.classList.toggle("light", next === "light");
       return next;
     });

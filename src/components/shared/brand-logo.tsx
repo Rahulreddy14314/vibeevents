@@ -20,13 +20,13 @@ export function BrandLogo({
         className
       )}
     >
-      <span className="relative h-8 w-8 shrink-0 overflow-hidden rounded-[2px] border border-border bg-[#0B0B0B]">
+      <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-[2px] border border-border bg-[#0B0B0B]">
         <Image
           src="/logo.jpg"
           alt={`${APP_CONFIG.name} logo`}
           fill
-          sizes="32px"
-          className="object-cover"
+          sizes="40px"
+          className="object-cover scale-[1.08]"
           priority
         />
       </span>

@@ -61,7 +61,7 @@ export async function POST() {
       await sendCallTimeReminderEmail({
         to: app.email,
         volunteerName: app.full_name,
-        eventTitle: ev?.title ?? "CrewPass Event",
+        eventTitle: ev?.title ?? "RapidCrew Event",
         dayLabel: day.label,
         callTime: formatTime(day.call_time),
         venue: ev?.venue ?? "",

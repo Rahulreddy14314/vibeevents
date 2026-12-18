@@ -127,7 +127,7 @@ export function QrCheckinClient({
       try {
         const { Html5Qrcode } = await import("html5-qrcode");
         if (cancelled) return;
-        const qr = new Html5Qrcode("vibeevents-qr-reader");
+        const qr = new Html5Qrcode("rapidcrew-qr-reader");
         scannerRef.current = qr;
 
         await qr.start(
@@ -261,7 +261,7 @@ export function QrCheckinClient({
           </div>
 
           <div
-            id="vibeevents-qr-reader"
+            id="rapidcrew-qr-reader"
             className="min-h-[260px] w-full overflow-hidden border border-border bg-background flex items-center justify-center"
           >
             {!scannerActive && (

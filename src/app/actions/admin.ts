@@ -279,7 +279,7 @@ export async function reviewApplicationAction(payload: unknown) {
         await sendApplicationAcceptedEmail({
           to: app.email,
           volunteerName: app.full_name,
-          eventTitle: eventInfo?.title ?? "CrewPass Event",
+          eventTitle: eventInfo?.title ?? "RapidCrew Event",
           roleName: assignedRoleName,
           confirmedDays: confirmedDayStrings,
           venue: `${eventInfo?.venue ?? ""}, ${eventInfo?.city ?? ""}`,
@@ -290,7 +290,7 @@ export async function reviewApplicationAction(payload: unknown) {
         await sendApplicationWaitlistedEmail({
           to: app.email,
           volunteerName: app.full_name,
-          eventTitle: eventInfo?.title ?? "CrewPass Event",
+          eventTitle: eventInfo?.title ?? "RapidCrew Event",
           applicationId: app.id,
           adminMessage: input.admin_message || undefined,
         });
@@ -298,7 +298,7 @@ export async function reviewApplicationAction(payload: unknown) {
         await sendApplicationRejectedEmail({
           to: app.email,
           volunteerName: app.full_name,
-          eventTitle: eventInfo?.title ?? "CrewPass Event",
+          eventTitle: eventInfo?.title ?? "RapidCrew Event",
           adminMessage: input.admin_message || undefined,
         });
       }
@@ -362,7 +362,7 @@ export async function bulkUpdateApplicationsAction(
           await sendApplicationAcceptedEmail({
             to: app.email,
             volunteerName: app.full_name,
-            eventTitle: ev?.title ?? "CrewPass Event",
+            eventTitle: ev?.title ?? "RapidCrew Event",
             roleName: "Assigned Crew",
             confirmedDays: [],
             venue: `${ev?.venue ?? ""}, ${ev?.city ?? ""}`,
@@ -372,14 +372,14 @@ export async function bulkUpdateApplicationsAction(
           await sendApplicationWaitlistedEmail({
             to: app.email,
             volunteerName: app.full_name,
-            eventTitle: ev?.title ?? "CrewPass Event",
+            eventTitle: ev?.title ?? "RapidCrew Event",
             applicationId: app.id,
           });
         } else if (status === "rejected") {
           await sendApplicationRejectedEmail({
             to: app.email,
             volunteerName: app.full_name,
-            eventTitle: ev?.title ?? "CrewPass Event",
+            eventTitle: ev?.title ?? "RapidCrew Event",
           });
         }
       } catch (e) {

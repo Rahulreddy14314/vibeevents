@@ -71,7 +71,7 @@ function AdminLoginForm() {
               variant="underline"
               type="email"
               autoComplete="email"
-              placeholder="organiser@vibeevents.example"
+              placeholder="organiser@rapidcrew.example"
               {...form.register("email")}
             />
             {form.formState.errors.email && (

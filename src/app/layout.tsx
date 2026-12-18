@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   },
   description: APP_CONFIG.description,
   icons: {
-    icon: "/logo.jpg",
-    shortcut: "/logo.jpg",
-    apple: "/logo.jpg",
+    icon: [{ url: "/logo.jpg?v=2", type: "image/jpeg" }],
+    shortcut: [{ url: "/logo.jpg?v=2", type: "image/jpeg" }],
+    apple: [{ url: "/logo.jpg?v=2", type: "image/jpeg" }],
   },
   openGraph: {
     title: `${APP_CONFIG.name} — ${APP_CONFIG.tagline}`,

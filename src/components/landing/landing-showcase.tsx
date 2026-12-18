@@ -200,6 +200,21 @@ export function LandingShowcase({
         </div>
 
         <div className="mx-auto w-full max-w-[1400px] my-auto py-12">
+          <div className="mb-6 flex items-center gap-4">
+            <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-[2px] border border-border bg-[#0B0B0B]">
+              <Image
+                src="/logo.jpg"
+                alt={`${APP_CONFIG.name} emblem`}
+                fill
+                sizes="56px"
+                className="object-cover scale-[1.08]"
+                priority
+              />
+            </div>
+            <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
+              Official Crew Operations / Hyderabad
+            </span>
+          </div>
           <div className="overflow-hidden">
             <h1 className="reveal-line font-display text-[clamp(3.75rem,14.5vw,13.75rem)] leading-[0.86] tracking-[-0.04em] text-foreground">
               {APP_CONFIG.name}
